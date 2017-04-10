@@ -18,4 +18,5 @@ To represent the data were sending over, we are going to use an 16 pin LCD with 
 ## Adding a Temperature Sensor:
 The temperature sensor that were using is a TMP100 temperature sensor with I2C compatibility. We isolated the LCD and the Temperature sensors together from the Bluetooth modules to minimize the work we would encounter if we were to troubleshoot. We followed the TMP100 datasheet and chose a slave address where none of the chip's pins were left open and at a 9-bit resolution. Once we started programming we made sure to define the address of the chip and set the resolution bits to read the temperature's "raw" data. The data is multiplied by .0625 which is a value provided in the datasheet to produce an actual temperature in Celsius at an accuracy of 0.5 C. We set up our code by having it say "Celsius: " with the data following it right after. Once we saw it display how we want it to, we separated the temperature sensor and the LCD from each other. Moving the temperature sensor to the MASTER Bluetooth module (Sender) and placing the LCD on the SLAVE Bluetooth module (Receiver).
 
-## Problems with  
+## Sending the data from Sender to Receiver:
+While the 
