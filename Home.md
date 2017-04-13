@@ -27,4 +27,5 @@ Now that information is displayed on the LCD, we now want to show an indication 
 ## Humidity Sensor
 We used a DHT11 humiture sensor which provides both a temperature and humidity sensor. The product itself had three pins that will be connected to power, ground, and data which will be sent to the Arduino. The sensor is using Serial peripheral interface to communicate with the micro controller so a library is necessary for it to operate. We found a library for the humiture sensor in the Arduino library and also encountered a problem with using the recent version. We simply used a version older of the simple DHT library to remedy the problem. With the help of the library, we got the readings of the sensor in one line. Remembering that we already prepared the Receiver to handle another reading, we simply added a comma in between data as it passes through the Serial. Checking the Receiver's Serial monitor we found the extra temperature and humidity sensor. By utilizing the empty second row of the LCD we are now reading the humidity and along with the temperature. 
 
-## 
+## SD Card Reader
+Now that we have visible data we want to store data so we can graph how an actual device like a refrigerator is operating and see if it is actually on it's specifications. The SD card reader were using the is the microSD Transflash Breakout board from Sparkfun. 
